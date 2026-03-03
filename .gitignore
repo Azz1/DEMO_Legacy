@@ -1,0 +1,27 @@
+# Windows build outputs
+*.exe
+*.dll
+*.lib
+*.exp
+*.ilk
+*.pdb
+*.obj
+*.bsc
+*.opt
+*.ncb
+*.suo
+*.suo.old
+*.sln.old
+*.tlb
+*.user
+*.aps
+*.plg
+# MFC debug/release build dirs
+**/Debug/
+**/Release/
+# Old backups
+*.old
+_UpgradeReport_Files/
+UpgradeLog.XML
+# Raw data
+*.raw

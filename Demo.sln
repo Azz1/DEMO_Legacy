@@ -1,0 +1,61 @@
+Microsoft Visual Studio Solution File, Format Version 9.00
+# Visual Studio 2005
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Diagram", "DIAGRAM\Diagram.vcproj", "{31CB8A57-C2C1-414B-A430-C776FF9E2F7C}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Ecosys", "ECOSYS\Ecosys.vcproj", "{52DAE93E-BDD7-4B05-AD80-D763DA6668BB}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Geograph", "GEOGRAPH\Geograph.vcproj", "{B51F26E6-CCD7-4A15-877B-52F979A1933F}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Gwb", "GWB\Gwb.vcproj", "{950BE410-5EFC-47B9-8B2F-56B379EC5646}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Show", "SHOW\Show.vcproj", "{868ABC71-628B-4608-878A-150663C599F2}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "demo", "Demo.vcproj", "{50D5B057-5CDA-446A-9138-364230E6D797}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "eyes", "EYES\eyes.vcproj", "{B186510B-4135-481D-A7A2-F1EFBE1C2BF0}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Evaluate", "Evaluate\Evaluate.vcproj", "{5CB5B481-CA8B-418C-94C0-46DBA35CF5CF}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Win32 = Debug|Win32
+		Release|Win32 = Release|Win32
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{31CB8A57-C2C1-414B-A430-C776FF9E2F7C}.Debug|Win32.ActiveCfg = Debug|Win32
+		{31CB8A57-C2C1-414B-A430-C776FF9E2F7C}.Debug|Win32.Build.0 = Debug|Win32
+		{31CB8A57-C2C1-414B-A430-C776FF9E2F7C}.Release|Win32.ActiveCfg = Release|Win32
+		{31CB8A57-C2C1-414B-A430-C776FF9E2F7C}.Release|Win32.Build.0 = Release|Win32
+		{52DAE93E-BDD7-4B05-AD80-D763DA6668BB}.Debug|Win32.ActiveCfg = Debug|Win32
+		{52DAE93E-BDD7-4B05-AD80-D763DA6668BB}.Debug|Win32.Build.0 = Debug|Win32
+		{52DAE93E-BDD7-4B05-AD80-D763DA6668BB}.Release|Win32.ActiveCfg = Release|Win32
+		{52DAE93E-BDD7-4B05-AD80-D763DA6668BB}.Release|Win32.Build.0 = Release|Win32
+		{B51F26E6-CCD7-4A15-877B-52F979A1933F}.Debug|Win32.ActiveCfg = Debug|Win32
+		{B51F26E6-CCD7-4A15-877B-52F979A1933F}.Debug|Win32.Build.0 = Debug|Win32
+		{B51F26E6-CCD7-4A15-877B-52F979A1933F}.Release|Win32.ActiveCfg = Release|Win32
+		{B51F26E6-CCD7-4A15-877B-52F979A1933F}.Release|Win32.Build.0 = Release|Win32
+		{950BE410-5EFC-47B9-8B2F-56B379EC5646}.Debug|Win32.ActiveCfg = Debug|Win32
+		{950BE410-5EFC-47B9-8B2F-56B379EC5646}.Debug|Win32.Build.0 = Debug|Win32
+		{950BE410-5EFC-47B9-8B2F-56B379EC5646}.Release|Win32.ActiveCfg = Release|Win32
+		{950BE410-5EFC-47B9-8B2F-56B379EC5646}.Release|Win32.Build.0 = Release|Win32
+		{868ABC71-628B-4608-878A-150663C599F2}.Debug|Win32.ActiveCfg = Debug|Win32
+		{868ABC71-628B-4608-878A-150663C599F2}.Debug|Win32.Build.0 = Debug|Win32
+		{868ABC71-628B-4608-878A-150663C599F2}.Release|Win32.ActiveCfg = Release|Win32
+		{868ABC71-628B-4608-878A-150663C599F2}.Release|Win32.Build.0 = Release|Win32
+		{50D5B057-5CDA-446A-9138-364230E6D797}.Debug|Win32.ActiveCfg = Debug|Win32
+		{50D5B057-5CDA-446A-9138-364230E6D797}.Debug|Win32.Build.0 = Debug|Win32
+		{50D5B057-5CDA-446A-9138-364230E6D797}.Release|Win32.ActiveCfg = Release|Win32
+		{50D5B057-5CDA-446A-9138-364230E6D797}.Release|Win32.Build.0 = Release|Win32
+		{B186510B-4135-481D-A7A2-F1EFBE1C2BF0}.Debug|Win32.ActiveCfg = Debug|Win32
+		{B186510B-4135-481D-A7A2-F1EFBE1C2BF0}.Debug|Win32.Build.0 = Debug|Win32
+		{B186510B-4135-481D-A7A2-F1EFBE1C2BF0}.Release|Win32.ActiveCfg = Release|Win32
+		{B186510B-4135-481D-A7A2-F1EFBE1C2BF0}.Release|Win32.Build.0 = Release|Win32
+		{5CB5B481-CA8B-418C-94C0-46DBA35CF5CF}.Debug|Win32.ActiveCfg = Debug|Win32
+		{5CB5B481-CA8B-418C-94C0-46DBA35CF5CF}.Debug|Win32.Build.0 = Debug|Win32
+		{5CB5B481-CA8B-418C-94C0-46DBA35CF5CF}.Release|Win32.ActiveCfg = Release|Win32
+		{5CB5B481-CA8B-418C-94C0-46DBA35CF5CF}.Release|Win32.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

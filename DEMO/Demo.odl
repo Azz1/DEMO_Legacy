@@ -1,0 +1,39 @@
+// demo.odl : type library source for demo.exe
+
+// This file will be processed by the Make Type Library (mktyplib) tool to
+// produce the type library (demo.tlb).
+
+[ uuid(5E5A4861-3754-11D0-B28B-444553540000), version(1.0) ]
+library Demo
+{
+	importlib("stdole32.tlb");
+	
+	//  Primary dispatch interface for CDemoDoc
+	
+	[ uuid(5E5A4862-3754-11D0-B28B-444553540000) ]
+	dispinterface IDemo
+	{
+		properties:
+			// NOTE - ClassWizard will maintain property information here.
+			//    Use extreme caution when editing this section.
+			//{{AFX_ODL_PROP(CDemoDoc)
+			//}}AFX_ODL_PROP
+			
+		methods:
+			// NOTE - ClassWizard will maintain method information here.
+			//    Use extreme caution when editing this section.
+			//{{AFX_ODL_METHOD(CDemoDoc)
+			//}}AFX_ODL_METHOD
+
+	};
+
+	//  Class information for CDemoDoc
+	
+	[ uuid(5E5A4860-3754-11D0-B28B-444553540000) ]
+	coclass Document
+	{
+		[default] dispinterface IDemo;
+	};
+
+	//{{AFX_APPEND_ODL}}
+};

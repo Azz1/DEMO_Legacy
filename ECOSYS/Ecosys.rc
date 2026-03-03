@@ -1,0 +1,115 @@
+//Microsoft Developer Studio generated resource script.
+//
+#include "resource.h"
+
+#define APSTUDIO_READONLY_SYMBOLS
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 2 resource.
+//
+#include "afxres.h"
+
+/////////////////////////////////////////////////////////////////////////////
+#undef APSTUDIO_READONLY_SYMBOLS
+
+/////////////////////////////////////////////////////////////////////////////
+// English (U.S.) resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ENU)
+#ifdef _WIN32
+LANGUAGE LANG_ENGLISH, SUBLANG_ENGLISH_US
+#pragma code_page(1252)
+#endif //_WIN32
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog
+//
+
+IDD_ECOSYSSETUP DIALOG DISCARDABLE  0, 0, 125, 143
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "EcosysSetupDialog"
+FONT 8, "MS Sans Serif"
+BEGIN
+    EDITTEXT        IDC_IEDIT1,50,7,57,12,ES_AUTOHSCROLL | ES_NUMBER | 
+                    WS_VSCROLL
+    EDITTEXT        IDC_IEDIT2,50,21,57,12,ES_AUTOHSCROLL | WS_VSCROLL
+    EDITTEXT        IDC_IEDIT3,50,35,57,12,ES_AUTOHSCROLL | WS_VSCROLL
+    EDITTEXT        IDC_IEDIT4,50,49,57,12,ES_AUTOHSCROLL | WS_VSCROLL
+    EDITTEXT        IDC_IEDIT5,50,63,57,12,ES_AUTOHSCROLL | WS_VSCROLL
+    EDITTEXT        IDC_FEDIT1,50,77,57,12,ES_AUTOHSCROLL | WS_VSCROLL
+    EDITTEXT        IDC_FEDIT2,50,91,57,12,ES_AUTOHSCROLL | WS_VSCROLL
+    EDITTEXT        IDC_FEDIT3,50,105,57,12,ES_AUTOHSCROLL | WS_VSCROLL
+    DEFPUSHBUTTON   "OK",IDOK,7,122,30,14
+    PUSHBUTTON      "Cancel",IDCANCEL,43,122,38,14
+    PUSHBUTTON      "Reset",IDC_RESET,86,122,32,14
+    RTEXT           "InitCount:",IDC_STATIC,7,7,40,10
+    RTEXT           "NewFood:",IDC_STATIC,7,21,40,10
+    RTEXT           "MaxAge:",IDC_STATIC,7,35,40,10
+    RTEXT           "RepAge:",IDC_STATIC,7,49,40,10
+    RTEXT           "Cycle:",IDC_STATIC,7,63,40,10
+    RTEXT           "MaxEnergy:",IDC_STATIC,7,77,40,10
+    RTEXT           "RepEnergy:",IDC_STATIC,7,91,40,10
+    RTEXT           "FoodValue:",IDC_STATIC,7,105,40,10
+END
+
+
+#ifdef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+1 TEXTINCLUDE DISCARDABLE 
+BEGIN
+    "resource.h\0"
+END
+
+2 TEXTINCLUDE DISCARDABLE 
+BEGIN
+    "#include ""afxres.h""\r\n"
+    "\0"
+END
+
+3 TEXTINCLUDE DISCARDABLE 
+BEGIN
+    "\r\n"
+    "\0"
+END
+
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// DESIGNINFO
+//
+
+#ifdef APSTUDIO_INVOKED
+GUIDELINES DESIGNINFO DISCARDABLE 
+BEGIN
+    IDD_ECOSYSSETUP, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 118
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 136
+    END
+END
+#endif    // APSTUDIO_INVOKED
+
+#endif    // English (U.S.) resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+#ifndef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 3 resource.
+//
+
+
+/////////////////////////////////////////////////////////////////////////////
+#endif    // not APSTUDIO_INVOKED
+

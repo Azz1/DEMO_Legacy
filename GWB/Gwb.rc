@@ -1,0 +1,116 @@
+//Microsoft Developer Studio generated resource script.
+//
+#include "resource.h"
+
+#define APSTUDIO_READONLY_SYMBOLS
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 2 resource.
+//
+#include "afxres.h"
+
+/////////////////////////////////////////////////////////////////////////////
+#undef APSTUDIO_READONLY_SYMBOLS
+
+/////////////////////////////////////////////////////////////////////////////
+// English (U.S.) resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ENU)
+#ifdef _WIN32
+LANGUAGE LANG_ENGLISH, SUBLANG_ENGLISH_US
+#pragma code_page(1252)
+#endif //_WIN32
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog
+//
+
+IDD_GWBSETUP DIALOG DISCARDABLE  0, 0, 228, 102
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "GwbSetupDialog"
+FONT 8, "MS Sans Serif"
+BEGIN
+    EDITTEXT        IDC_FEDIT1,32,17,48,12,ES_AUTOHSCROLL | WS_VSCROLL
+    EDITTEXT        IDC_FEDIT2,102,17,48,12,ES_AUTOHSCROLL | WS_VSCROLL
+    EDITTEXT        IDC_FEDIT3,172,17,48,12,ES_AUTOHSCROLL | WS_VSCROLL
+    EDITTEXT        IDC_FEDIT4,32,41,48,12,ES_AUTOHSCROLL | WS_VSCROLL
+    EDITTEXT        IDC_FEDIT5,102,41,48,12,ES_AUTOHSCROLL | WS_VSCROLL
+    EDITTEXT        IDC_FEDIT6,172,41,48,12,ES_AUTOHSCROLL | WS_VSCROLL
+    EDITTEXT        IDC_FEDIT7,32,60,48,12,ES_AUTOHSCROLL | WS_VSCROLL
+    EDITTEXT        IDC_IEDIT1,172,60,48,12,ES_AUTOHSCROLL | WS_VSCROLL
+    DEFPUSHBUTTON   "OK",IDOK,11,81,50,14
+    PUSHBUTTON      "Reset",IDC_RESET,91,81,50,14
+    PUSHBUTTON      "Cancel",IDCANCEL,171,81,50,14
+    LTEXT           "Origin:",IDC_STATIC,7,7,24,10
+    RTEXT           "X",IDC_STATIC,20,17,8,10
+    RTEXT           "Y",IDC_STATIC,90,17,8,10
+    RTEXT           "Z",IDC_STATIC,160,17,8,10
+    LTEXT           "Eye:",IDC_STATIC,7,30,24,10
+    RTEXT           "Radio",IDC_STATIC,7,41,21,10
+    RTEXT           "Theta",IDC_STATIC,83,41,18,10
+    RTEXT           "Rz",IDC_STATIC,155,41,13,10
+    RTEXT           "Project:",IDC_STATIC,7,60,23,10
+    RTEXT           "Option:",IDC_STATIC,143,60,26,10
+END
+
+
+#ifdef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+1 TEXTINCLUDE DISCARDABLE 
+BEGIN
+    "resource.h\0"
+END
+
+2 TEXTINCLUDE DISCARDABLE 
+BEGIN
+    "#include ""afxres.h""\r\n"
+    "\0"
+END
+
+3 TEXTINCLUDE DISCARDABLE 
+BEGIN
+    "\r\n"
+    "\0"
+END
+
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// DESIGNINFO
+//
+
+#ifdef APSTUDIO_INVOKED
+GUIDELINES DESIGNINFO DISCARDABLE 
+BEGIN
+    IDD_GWBSETUP, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 221
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 95
+    END
+END
+#endif    // APSTUDIO_INVOKED
+
+#endif    // English (U.S.) resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+#ifndef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 3 resource.
+//
+
+
+/////////////////////////////////////////////////////////////////////////////
+#endif    // not APSTUDIO_INVOKED
+

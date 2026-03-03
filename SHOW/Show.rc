@@ -1,0 +1,244 @@
+//Microsoft Developer Studio generated resource script.
+//
+#include "resource.h"
+
+#define APSTUDIO_READONLY_SYMBOLS
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 2 resource.
+//
+#include "afxres.h"
+
+/////////////////////////////////////////////////////////////////////////////
+#undef APSTUDIO_READONLY_SYMBOLS
+
+/////////////////////////////////////////////////////////////////////////////
+// English (U.S.) resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ENU)
+#ifdef _WIN32
+LANGUAGE LANG_ENGLISH, SUBLANG_ENGLISH_US
+#pragma code_page(1252)
+#endif //_WIN32
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog
+//
+
+IDD_MANDELSETUP DIALOG DISCARDABLE  0, 0, 186, 87
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "MandelSetupDialog"
+FONT 8, "MS Sans Serif"
+BEGIN
+    EDITTEXT        IDC_IEDIT1,42,9,57,12,ES_AUTOHSCROLL | ES_NUMBER | 
+                    WS_VSCROLL
+    EDITTEXT        IDC_FEDIT1,34,28,57,12,ES_AUTOHSCROLL
+    EDITTEXT        IDC_FEDIT2,121,28,57,12,ES_AUTOHSCROLL
+    EDITTEXT        IDC_FEDIT3,34,44,57,12,ES_AUTOHSCROLL
+    EDITTEXT        IDC_FEDIT4,121,44,57,12,ES_AUTOHSCROLL
+    DEFPUSHBUTTON   "OK",IDOK,11,66,50,14
+    PUSHBUTTON      "Reset",IDC_RESET,71,66,50,14
+    PUSHBUTTON      "Cancel",IDCANCEL,129,66,50,14
+    RTEXT           "Precision:",IDC_STATIC,7,10,32,10
+    RTEXT           "StartX:",IDC_STATIC,7,28,23,10
+    RTEXT           "StartY:",IDC_STATIC,96,28,23,10
+    RTEXT           "EndX:",IDC_STATIC,7,44,23,10
+    RTEXT           "EndY:",IDC_STATIC,96,44,23,10
+END
+
+IDD_JULIASETUP DIALOG DISCARDABLE  0, 0, 186, 118
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "JuliaSetupDialog"
+FONT 8, "MS Sans Serif"
+BEGIN
+    EDITTEXT        IDC_IEDIT1,42,9,57,12,ES_AUTOHSCROLL | ES_NUMBER | 
+                    WS_VSCROLL
+    EDITTEXT        IDC_FEDIT5,34,30,57,12,ES_AUTOHSCROLL | WS_VSCROLL
+    EDITTEXT        IDC_FEDIT6,121,30,57,12,ES_AUTOHSCROLL | WS_VSCROLL
+    EDITTEXT        IDC_FEDIT1,34,47,57,12,ES_AUTOHSCROLL
+    EDITTEXT        IDC_FEDIT2,121,47,57,12,ES_AUTOHSCROLL
+    EDITTEXT        IDC_FEDIT3,34,63,57,12,ES_AUTOHSCROLL
+    EDITTEXT        IDC_FEDIT4,121,63,57,12,ES_AUTOHSCROLL
+    DEFPUSHBUTTON   "OK",IDOK,11,87,50,14
+    PUSHBUTTON      "Reset",IDC_RESET,71,87,50,14
+    PUSHBUTTON      "Cancel",IDCANCEL,129,87,50,14
+    RTEXT           "Precision:",IDC_STATIC,7,10,32,10
+    RTEXT           "StartX:",IDC_STATIC,7,47,23,10
+    RTEXT           "StartY:",IDC_STATIC,96,47,23,10
+    RTEXT           "EndX:",IDC_STATIC,7,63,23,10
+    RTEXT           "EndY:",IDC_STATIC,96,63,23,10
+    RTEXT           "Real:",IDC_STATIC,7,30,23,10
+    RTEXT           "Image:",IDC_STATIC,96,30,23,10
+END
+
+IDD_JOUTSETUP DIALOG DISCARDABLE  0, 0, 186, 63
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "JoutSetupDialog"
+FONT 8, "MS Sans Serif"
+BEGIN
+    EDITTEXT        IDC_FEDIT5,34,14,57,12,ES_AUTOHSCROLL | WS_VSCROLL
+    EDITTEXT        IDC_FEDIT6,121,14,57,12,ES_AUTOHSCROLL | WS_VSCROLL
+    DEFPUSHBUTTON   "OK",IDOK,11,35,50,14
+    PUSHBUTTON      "Reset",IDC_RESET,71,35,50,14
+    PUSHBUTTON      "Cancel",IDCANCEL,129,35,50,14
+    RTEXT           "Real:",IDC_STATIC,7,14,23,10
+    RTEXT           "Image:",IDC_STATIC,96,14,23,10
+END
+
+IDD_TRAMMELSETUP DIALOG DISCARDABLE  0, 0, 186, 49
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "TrammelSetupDialog"
+FONT 8, "MS Sans Serif"
+BEGIN
+    EDITTEXT        IDC_IEDIT1,20,7,44,12,ES_AUTOHSCROLL | ES_NUMBER | 
+                    WS_VSCROLL
+    EDITTEXT        IDC_IEDIT2,79,7,44,12,ES_AUTOHSCROLL | ES_NUMBER | 
+                    WS_VSCROLL
+    EDITTEXT        IDC_IEDIT3,135,7,44,12,ES_AUTOHSCROLL | ES_NUMBER | 
+                    WS_VSCROLL
+    DEFPUSHBUTTON   "OK",IDOK,11,26,50,14
+    PUSHBUTTON      "Reset",IDC_RESET,71,26,50,14
+    PUSHBUTTON      "Cancel",IDCANCEL,129,26,50,14
+    RTEXT           "N:",IDC_STATIC,7,7,10,10
+    RTEXT           "S:",IDC_STATIC,66,7,10,10
+    RTEXT           "K:",IDC_STATIC,122,7,10,10
+END
+
+IDD_LORENZSETUP DIALOG DISCARDABLE  0, 0, 228, 102
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "LorenzSetupDialog"
+FONT 8, "MS Sans Serif"
+BEGIN
+    EDITTEXT        IDC_FEDIT1,32,17,48,12,ES_AUTOHSCROLL | WS_VSCROLL
+    EDITTEXT        IDC_FEDIT2,102,17,48,12,ES_AUTOHSCROLL | WS_VSCROLL
+    EDITTEXT        IDC_FEDIT3,172,17,48,12,ES_AUTOHSCROLL | WS_VSCROLL
+    EDITTEXT        IDC_FEDIT4,32,41,48,12,ES_AUTOHSCROLL | WS_VSCROLL
+    EDITTEXT        IDC_FEDIT5,102,41,48,12,ES_AUTOHSCROLL | WS_VSCROLL
+    EDITTEXT        IDC_FEDIT6,172,41,48,12,ES_AUTOHSCROLL | WS_VSCROLL
+    EDITTEXT        IDC_FEDIT7,32,60,48,12,ES_AUTOHSCROLL | WS_VSCROLL
+    EDITTEXT        IDC_FEDIT8,102,60,30,12,ES_AUTOHSCROLL | WS_VSCROLL
+    EDITTEXT        IDC_FEDIT9,146,60,28,12,ES_AUTOHSCROLL | WS_VSCROLL
+    EDITTEXT        IDC_FEDIT10,187,60,34,12,ES_AUTOHSCROLL | WS_VSCROLL
+    DEFPUSHBUTTON   "OK",IDOK,11,81,50,14
+    PUSHBUTTON      "Reset",IDC_RESET,91,81,50,14
+    PUSHBUTTON      "Cancel",IDCANCEL,171,81,50,14
+    LTEXT           "Origin:",IDC_STATIC,7,7,24,10
+    RTEXT           "X",IDC_STATIC,20,17,8,10
+    RTEXT           "Y",IDC_STATIC,90,17,8,10
+    RTEXT           "Z",IDC_STATIC,160,17,8,10
+    LTEXT           "Eye:",IDC_STATIC,7,30,24,10
+    RTEXT           "Radio",IDC_STATIC,7,41,21,10
+    RTEXT           "Theta",IDC_STATIC,83,41,18,10
+    RTEXT           "Rz",IDC_STATIC,155,41,13,10
+    RTEXT           "Project:",IDC_STATIC,7,60,23,10
+    RTEXT           "delta",IDC_STATIC,84,61,16,10
+    RTEXT           "R",IDC_STATIC,136,61,8,10
+    RTEXT           "B",IDC_STATIC,175,61,8,10
+END
+
+IDD_LSYSSETUP DIALOG DISCARDABLE  0, 0, 186, 47
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "LsysSetupDialog"
+FONT 8, "MS Sans Serif"
+BEGIN
+    EDITTEXT        IDC_IEDIT1,42,9,57,12,ES_AUTOHSCROLL | ES_NUMBER | 
+                    WS_VSCROLL
+    DEFPUSHBUTTON   "OK",IDOK,11,26,50,14
+    PUSHBUTTON      "Reset",IDC_RESET,71,26,50,14
+    PUSHBUTTON      "Cancel",IDCANCEL,129,26,50,14
+    RTEXT           "Level:",IDC_STATIC,7,10,32,10
+END
+
+
+#ifdef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+1 TEXTINCLUDE DISCARDABLE 
+BEGIN
+    "resource.h\0"
+END
+
+2 TEXTINCLUDE DISCARDABLE 
+BEGIN
+    "#include ""afxres.h""\r\n"
+    "\0"
+END
+
+3 TEXTINCLUDE DISCARDABLE 
+BEGIN
+    "\r\n"
+    "\0"
+END
+
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// DESIGNINFO
+//
+
+#ifdef APSTUDIO_INVOKED
+GUIDELINES DESIGNINFO DISCARDABLE 
+BEGIN
+    IDD_JULIASETUP, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 179
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 111
+    END
+
+    IDD_JOUTSETUP, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 179
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 56
+    END
+
+    IDD_TRAMMELSETUP, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 179
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 42
+    END
+
+    IDD_LORENZSETUP, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 221
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 95
+    END
+
+    IDD_LSYSSETUP, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 179
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 40
+    END
+END
+#endif    // APSTUDIO_INVOKED
+
+#endif    // English (U.S.) resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+#ifndef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 3 resource.
+//
+
+
+/////////////////////////////////////////////////////////////////////////////
+#endif    // not APSTUDIO_INVOKED
+

@@ -1,0 +1,20 @@
+;Eyes.def
+;Entry/Exit Code -- Windows EXE all functions exportable !
+
+NAME        EYES
+DESCRIPTION	'Eyes Demonstrator'
+EXETYPE   	WINDOWS
+STUB		'WINSTUB.EXE'
+CODE		LOADONCALL MOVEABLE DISCARDABLE
+DATA		PRELOAD MOVEABLE MULTIPLE
+HEAPSIZE        2048
+STACKSIZE	    5120
+SEGMENTS
+	_Eyes    PRELOAD MOVEABLE DISCARDABLE
+	_TEXT	 	PRELOAD MOVEABLE DISCARDABLE
+;EXPORTS
+;	EyesProc 		@1
+;	EyesHookProc	@2
+;	AboutProc      @3
+
+; End of file
